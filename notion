@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Your Name’s Life</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f6f9f6;
+  color: #4a4a4a;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  background: #eaf4ec;
+  padding: 25px;
+  border-radius: 18px;
+}
+
+.header h1 {
+  font-size: 26px;
+  margin: 0;
+}
+
+.quote {
+  font-size: 14px;
+  opacity: 0.7;
+  margin-top: 6px;
+}
+
+/* Grid Cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 16px;
+}
+
+/* Weekly Schedule */
+.schedule {
+  margin-top: 30px;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.day {
+  background: #eef5ff;
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.day h4 {
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+
+/* Habit Tracker */
+.habits {
+  margin-top: 30px;
+}
+
+.habit-item {
+  display: flex;
+  align-items: center;
+  margin: 6px 0;
+}
+
+.habit-item input {
+  margin-right: 10px;
+}
+
+/* Calendar */
+.calendar {
+  margin-top: 30px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.calendar-day {
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* Kanban */
+.kanban {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+
+.column {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.column h4 {
+  font-size: 14px;
+}
+
+.task {
+  background: #f1f5f9;
+  padding: 8px;
+  border-radius: 10px;
+  margin: 6px 0;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Your Name’s Life 🍓🌿✨</h1>
+    <div class="quote">
+      “Watch your thoughts, they become words…”
+    </div>
+  </div>
+
+  <!-- DASHBOARD CARDS -->
+  <div class="grid">
+    <div class="card">
+      <h3>🌱 Personal</h3>
+      <p>Daily notes, reflections</p>
+    </div>
+    <div class="card">
+
+      <h3>🎓 University</h3>
+      <p>Assignments & classes</p>
+    </div>
+    <div class="card">
+      <h3>🧠 Habit Tracker</h3>
+      <p>Build consistency</p>
+    </div>
+    <div class="card">
+      <h3>🛁 Self Care</h3>
+      <p>Mind & body check-in</p>
+    </div>
+  </div>
+
+  <!-- WEEKLY SCHEDULE -->
+  <div class="schedule">
+    <h3>📅 Weekly Schedule</h3>
+    <div class="days">
+      <div class="day"><h4>Monday</h4>Study</div>
+      <div class="day"><h4>Tuesday</h4>Class</div>
+      <div class="day"><h4>Wednesday</h4>Review</div>
+      <div class="day"><h4>Thursday</h4>Assignments</div>
+      <div class="day"><h4>Friday</h4>Catch up</div>
+    </div>
+  </div>
+
+  <!-- HABITS -->
+  <div class="habits">
+    <h3>🌸 Habit Tracker</h3>
+    <div class="habit-item"><input type="checkbox"> Wake Up Early</div>
+    <div class="habit-item"><input type="checkbox"> Exercise</div>
+    <div class="habit-item"><input type="checkbox"> Journal</div>
+    <div class="habit-item"><input type="checkbox"> Drink Water</div>
+  </div>
+
+  <!-- CALENDAR -->
+  <div class="calendar">
+    <h3>🗓 Calendar</h3>
+    <div class="calendar-grid">
+      <div class="calendar-day">Sun</div>
+      <div class="calendar-day">Mon</div>
+      <div class="calendar-day">Tue</div>
+      <div class="calendar-day">Wed</div>
+      <div class="calendar-day">Thu</div>
+      <div class="calendar-day">Fri</div>
+      <div class="calendar-day">Sat</div>
+    </div>
+  </div>
+
+  <!-- BACKBURNER -->
+  <div class="kanban">
+    <div class="column">
+      <h4>🕓 Not Started</h4>
+      <div class="task">Idea 1</div>
+    </div>
+    <div class="column">
+      <h4>⏳ In Progress</h4>
+      <div class="task">Project</div>
+    </div>
+    <div class="column">
+      <h4>✅ Done</h4>
+      <div class="task">Finished task</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
